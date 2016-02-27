@@ -1,0 +1,59 @@
+#### Description
+Add house
+
+#### Method
+POST
+
+#### Position
+http://example.net/api/houses
+
+#### HEAD
+See [house model](https://github.com/Rostlab/JS16_ProjectA/blob/master/app/models/house.js).
+Property 'name' is required!
+
+Example:
+`{name: 'Stark'}`
+
+#### Results
+
+200:
+{"message" : "Success", "data" : house}
+```
+```
+Example:
+`{
+  "message": "Success",
+  "data": {
+    "__v": 0,
+    "name": "Stark",
+    "_id": "56d1f57a264a9604f8e18da3",
+    "ancestralWeapon": [],
+    "title": []
+  }
+}`
+
+400
+{"message" : "Error: Bad request", "error" : err}
+```
+```
+Example:
+`{`
+  `"message": "Error: Bad request.",`
+  `"error": {`
+    `"message": "House validation failed",`
+    `"name": "ValidationError",`
+    `"errors": {`
+      `"name": {`
+        `"properties": {`
+          `"type": "required",`
+          `"message": "Path `{PATH}` is required.",`
+          `"path": "name"`
+        `},`
+        `"message": "Path `name` is required.",`
+        `"name": "ValidatorError",`
+        `"kind": "required",`
+        `"path": "name"`
+      `}`
+    `}`
+  `}`
+`}`
