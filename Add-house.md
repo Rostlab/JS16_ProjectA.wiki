@@ -17,11 +17,11 @@ Example:
 #### Results
 
 200:
+```
 {"message" : "Success", "data" : house}
 ```
-```
 Example:
-`{
+```{
   "message": "Success",
   "data": {
     "__v": 0,
@@ -30,14 +30,14 @@ Example:
     "ancestralWeapon": [],
     "title": []
   }
-}`
+}```
 
 400
-{"message" : "Error: Bad request", "error" : err}
+```{"message" : "Error: Bad request", "error" : err}
 ```
-```
+
 Example:
-`{`
+```{`
   `"message": "Error: Bad request.",`
   `"error": {`
     `"message": "House validation failed",`
@@ -56,4 +56,4 @@ Example:
       `}`
     `}`
   `}`
-`}`
+`}```
