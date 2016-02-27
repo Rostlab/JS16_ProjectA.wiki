@@ -12,8 +12,6 @@ PUT
 #### HEAD
 See [house model](https://github.com/Rostlab/JS16_ProjectA/blob/master/app/models/house.js).
 
-Property 'name' is required!
-
 Example:
 ```json
 {"name": "Lannister", "words" : "Hear Me Roar!"}
