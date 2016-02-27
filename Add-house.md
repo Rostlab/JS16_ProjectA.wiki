@@ -9,19 +9,22 @@ http://example.net/api/houses
 
 #### HEAD
 See [house model](https://github.com/Rostlab/JS16_ProjectA/blob/master/app/models/house.js).
+
 Property 'name' is required!
 
 Example:
-`{name: 'Stark'}`
-
+```json
+{"name": "Stark"}
+```
 #### Results
 
 200:
-```
+```json
 {"message" : "Success", "data" : house}
 ```
 Example:
-```{
+```json
+{
   "message": "Success",
   "data": {
     "__v": 0,
@@ -30,30 +33,32 @@ Example:
     "ancestralWeapon": [],
     "title": []
   }
-}```
-
-400
-```{"message" : "Error: Bad request", "error" : err}
+}
 ```
-
+400
+```json
+{"message" : "Error: Bad request", "error" : err}
+```
 Example:
-```{`
-  `"message": "Error: Bad request.",`
-  `"error": {`
-    `"message": "House validation failed",`
-    `"name": "ValidationError",`
-    `"errors": {`
-      `"name": {`
-        `"properties": {`
-          `"type": "required",`
-          `"message": "Path `{PATH}` is required.",`
-          `"path": "name"`
-        `},`
-        `"message": "Path `name` is required.",`
-        `"name": "ValidatorError",`
-        `"kind": "required",`
-        `"path": "name"`
-      `}`
-    `}`
-  `}`
-`}```
+```json
+{
+    "message": "Error: Bad request.",
+    "error": {
+        "message": "House validation failed",
+        "name": "ValidationError",
+        "errors": {
+            "name": {
+                "properties": {
+                    "type": "required",
+                    "message": "Path `{PATH}` is required.",
+                    "path": "name"
+                },
+                "message": "Path `name` is required.",
+                "name": "ValidatorError",
+                "kind": "required",
+                "path": "name"
+            }
+        }
+    }
+}
+```
