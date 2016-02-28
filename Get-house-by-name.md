@@ -21,7 +21,3 @@ http://example.net/api/houses/:houseName
 ```json
 {"message":"Failure. No house with name \":houseName\" existing!"}
 ```
-400
-```json
-{"message" : "Error", "error" : err}
-```
