@@ -17,7 +17,7 @@ http://example.net/api/houses/byId/:houseId
 {"message" : "Success", "data" : house}
 ```
 
-200:
+404:
 ```json
 {"message":"Failure. No house with name \":houseId\" existing!"}
 ```
