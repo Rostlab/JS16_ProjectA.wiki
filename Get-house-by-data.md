@@ -39,11 +39,11 @@ Example:
 }
 ```
 
-200:
+404:
 ```json
 {"message":"Failure. No house with that data existing!","data": data}
 ```
-400
+400:
 ```json
 {"message" : "Error", "error" : err}
 ```
