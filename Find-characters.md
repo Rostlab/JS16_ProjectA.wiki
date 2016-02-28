@@ -1,5 +1,5 @@
 #### Description
-Get characters by data
+Find characters
 
 #### Method
 POST
