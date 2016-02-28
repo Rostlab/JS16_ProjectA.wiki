@@ -16,7 +16,7 @@ Array of json objects.
 [{..},..,{..}]
 ```
 
-400
+200
 ```json
-{"message" : "Error", "error" : err}
+[]
 ```
