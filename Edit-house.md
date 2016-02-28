@@ -42,6 +42,24 @@ Example:
 }
 ```
 
+404
+```json
+{
+  "message": "Error. No house existing with that id",
+  "id": :houseId
+}
+```
+
+400
+```json
+{
+  "message": "Error: Bad request. No such property.",
+  "errorProperty": prop
+}
+```
+
+
+
 400
 ```json
 {
@@ -60,5 +78,4 @@ Example:
     "path": "_id"
   }
 }
-```
 ```
