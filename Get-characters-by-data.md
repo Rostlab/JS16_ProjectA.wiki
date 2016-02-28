@@ -1,5 +1,5 @@
 #### Description
-Get character by data
+Get characters by data
 
 #### Method
 POST
@@ -19,7 +19,7 @@ Example:
 
 200:
 ```json
-{"message" : "Success", "data" : character}
+{"message" : "Success", "data" : [characters]}
 ```
 
 404:
