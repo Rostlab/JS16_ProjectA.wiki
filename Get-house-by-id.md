@@ -19,9 +19,5 @@ http://example.net/api/houses/byId/:houseId
 
 404:
 ```json
-{"message":"Failure. No house with name \":houseId\" existing!"}
-```
-400
-```json
-{"message" : "Error", "error" : err}
+{ "message": "Failure. No house with that data existing!", "data": req };
 ```
