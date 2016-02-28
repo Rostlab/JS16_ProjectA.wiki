@@ -18,7 +18,7 @@ DELETE
 }
 ```
 
-200
+404
 ```json
 {
   "message": "Failure: No house with the id \":houseId\" is existing."
