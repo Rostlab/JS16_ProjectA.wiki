@@ -45,5 +45,5 @@ Example:
 ```
 400:
 ```json
-{"message" : "Error", "error" : err}
+{ message: 'Error: Bad request. Usage of non existing schema property!', errorProperty: err }
 ```
