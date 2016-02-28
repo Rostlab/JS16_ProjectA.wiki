@@ -21,6 +21,7 @@ DELETE
 404:
 ```json
 {
-  "message": "Failure: No house with the id \":houseTypeId\" is existing."
+  "message": "Failure: No house with that id is existing.",
+  "id": :houseTypeId
 }
 ```
