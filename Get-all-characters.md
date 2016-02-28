@@ -1,5 +1,5 @@
 #### Description
-Get characters
+Get all characters
 
 #### Method
 GET
