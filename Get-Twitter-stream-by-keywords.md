@@ -1,5 +1,5 @@
 #### Description
-Get Twitter Stream by Keywords
+Get Twitter stream by keywords
 
 #### Method
 GET
