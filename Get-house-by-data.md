@@ -1,11 +1,11 @@
 #### Description
-Get house by data
+Find houses
 
 #### Method
 POST
 
 #### Position
-http://example.net/api/houses/find/
+/api/houses/find/
 
 #### HEAD
 See [house model](https://github.com/Rostlab/JS16_ProjectA/blob/master/app/models/house.js).
