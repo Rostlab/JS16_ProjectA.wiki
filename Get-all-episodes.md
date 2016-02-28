@@ -1,5 +1,5 @@
 #### Description
-Get episodes
+Get all episodes
 
 #### Method
 GET
