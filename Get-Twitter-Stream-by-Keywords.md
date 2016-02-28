@@ -167,7 +167,7 @@ GET
 }
 ```
 
-200
+400
 ```json
 {
   "message": "Error.",
