@@ -19,5 +19,5 @@ http://example.net/api/houses/:houseName
 
 404:
 ```json
-{ message: 'Failure. No house with that data existing!', data: req };
+{ "message": "Failure. No house with that data existing!", data: req };
 ```
