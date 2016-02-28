@@ -1,11 +1,11 @@
 #### Description
-Get houses
+Get all houses
 
 #### Method
 GET
 
 #### Position
-http://example.net/api/houses
+/api/houses
 
 
 #### Results
