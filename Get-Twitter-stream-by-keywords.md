@@ -8,6 +8,7 @@ GET
 /api/twitter/search/:byKeyword
 
 :byKeyword has to be replaced.
+
 E.g. /api/twitter/search/Game of Thrones
 
 #### Results
