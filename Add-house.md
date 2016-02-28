@@ -35,6 +35,15 @@ Example:
   }
 }
 ```
+
+400
+```json
+{
+  "message": "Error. Property not valid to schema.",
+  "errorProperty": prop
+}
+```
+
 400
 ```json
 {"message" : "Error: Bad request", "error" : err}
