@@ -1,5 +1,5 @@
 #### Description
-Get episode by data
+Find episodes
 
 #### Method
 POST
