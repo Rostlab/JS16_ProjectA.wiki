@@ -11,6 +11,7 @@ GET
 :tweetCount has to be replaced by an integer.
 
 E.g. /api/twitter/search/Game of Thrones/3
+
 This request will search for 3 Tweets with keywords "Game of Thrones".
 
 #### Results
