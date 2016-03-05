@@ -1,15 +1,17 @@
 #### Description
-Get Twitter stream by keywords
+Get the latest Tweets by keywords and count.
 
 #### Method
 GET
 
 #### Position
-/api/twitter/search/:byKeyword
+/api/twitter/search/:byKeyword/:tweetCount
 
-:byKeyword has to be replaced.
+:byKeyword has to be replaced with the keywords. Spaces beetween keywords are allowed.
+:tweetCount has to be replaced by an integer.
 
-E.g. /api/twitter/search/Game of Thrones
+E.g. /api/twitter/search/Game of Thrones/3
+This request will search for 3 Tweets with the keywords "Game of Thrones".
 
 #### Results
 
